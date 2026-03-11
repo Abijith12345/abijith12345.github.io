@@ -1,0 +1,43 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CI/CD pipeline automation illustration">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+    <linearGradient id="card2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg2)" rx="30"/>
+  <g stroke="#374151" stroke-width="2" opacity="0.5">
+    <path d="M70 120 H1130"/>
+    <path d="M70 220 H1130"/>
+    <path d="M70 320 H1130"/>
+    <path d="M70 420 H1130"/>
+    <path d="M70 520 H1130"/>
+  </g>
+  <g>
+    <rect x="120" y="270" width="190" height="110" rx="18" fill="url(#card2)"/>
+    <rect x="380" y="270" width="190" height="110" rx="18" fill="url(#card2)"/>
+    <rect x="640" y="270" width="190" height="110" rx="18" fill="url(#card2)"/>
+    <rect x="900" y="270" width="190" height="110" rx="18" fill="url(#card2)"/>
+  </g>
+  <g fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">
+    <text x="167" y="335">BUILD</text>
+    <text x="420" y="335">TEST</text>
+    <text x="682" y="335">DEPLOY</text>
+    <text x="940" y="335">MONITOR</text>
+  </g>
+  <g stroke="#fb923c" stroke-width="10" stroke-linecap="round" fill="none">
+    <path d="M310 325 H380"/>
+    <path d="M570 325 H640"/>
+    <path d="M830 325 H900"/>
+  </g>
+  <g fill="#fb923c">
+    <path d="M362 313 l20 12 l-20 12 z"/>
+    <path d="M622 313 l20 12 l-20 12 z"/>
+    <path d="M882 313 l20 12 l-20 12 z"/>
+  </g>
+  <text x="120" y="140" fill="#5eead4" font-family="Segoe UI, Arial, sans-serif" font-size="34" letter-spacing="2">CONTINUOUS DELIVERY PIPELINE</text>
+</svg>
