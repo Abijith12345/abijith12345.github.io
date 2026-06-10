@@ -1,257 +1,295 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abijith H | DevOps Portfolio</title>
-  <meta name="description" content="DevOps Engineer portfolio of Abijith H Kulasekharam focused on AWS automation, Terraform, Python, and observability." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abijith H | DevOps Engineer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="bg-shapes" aria-hidden="true">
-    <span class="shape shape-a"></span>
-    <span class="shape shape-b"></span>
-    <span class="shape shape-c"></span>
+  <div class="page-shell">
+    <main class="portfolio-card">
+      <header class="topbar reveal">
+        <a class="brand" href="#">Abijith H</a>
+        <nav class="menu">
+          <a href="#tools">Tools</a>
+          <a class="pill" href="#services">Services</a>
+          <a href="#works">Works</a>
+          <a href="#notes">Testimonials</a>
+          <a href="#experience">Experience</a>
+        </nav>
+        <div class="contact-chip">
+          <span>DevOps Engineer</span>
+          <button class="icon-btn" aria-label="Call">↗</button>
+        </div>
+      </header>
+
+      <section class="hero reveal stagger-1">
+        <div class="hero-copy">
+          <p class="mail">abijith@example.com</p>
+          <h1>Hey There,<br>I&rsquo;m Abijith</h1>
+          <p class="lead">I build scalable cloud infrastructure, automate CI/CD pipelines, and make deployments reliable.</p>
+          <div class="experience-pill">
+            <strong>2</strong>
+            <span>YEARS<br>EXPERIENCE</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="splash"></div>
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=760&q=80" alt="Portrait">
+          <div class="badge">
+            <p>AWS</p>
+            <p>TERRAFORM</p>
+            <p>DEVOPS ENGINEER</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="tools" class="tools-cloud reveal stagger-2">
+        <h2>CloudOps Tool Stack</h2>
+        <p>Floating icons of platforms and tools I use for infrastructure, automation, observability, and operations.</p>
+        <div class="floating-tools" aria-label="CloudOps tool icons">
+          <article class="tool-pill"><img src="https://cdn.simpleicons.org/terraform/7B42BC" alt="Terraform"><span>Terraform</span></article>
+          <article class="tool-pill"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python"><span>Python</span></article>
+          <article class="tool-pill"><img src="https://cdn.simpleicons.org/datadog/632CA6" alt="Datadog"><span>Datadog</span></article>
+          <article class="tool-pill"><img src="https://cdn.simpleicons.org/newrelic/1CE783" alt="New Relic"><span>New Relic</span></article>
+          <article class="tool-pill"><img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt="AWS"><span>AWS</span></article>
+          <article class="tool-pill"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker"><span>Docker</span></article>
+          <article class="tool-pill"><img src="https://cdn.simpleicons.org/kubernetes/326CE5" alt="Kubernetes"><span>Kubernetes</span></article>
+          <article class="tool-pill"><img src="https://cdn.simpleicons.org/jenkins/D24939" alt="Jenkins"><span>Jenkins</span></article>
+          <article class="tool-pill"><img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions"><span>GitHub Actions</span></article>
+          <article class="tool-pill"><img src="https://cdn.simpleicons.org/prometheus/E6522C" alt="Prometheus"><span>Prometheus</span></article>
+          <article class="tool-pill"><img src="https://cdn.simpleicons.org/grafana/F46800" alt="Grafana"><span>Grafana</span></article>
+          <article class="tool-pill"><img src="https://cdn.simpleicons.org/nginx/009639" alt="Nginx"><span>Nginx</span></article>
+        </div>
+      </section>
+
+      <section id="services" class="help-grid reveal stagger-3">
+        <div class="service-list">
+          <article class="service-card">
+            <span class="service-dot teal">●</span>
+            <div>
+              <h3>Website Design</h3>
+              <p>Cloud Infrastructure</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-dot gold">●</span>
+            <div>
+              <h3>CI/CD Automation</h3>
+              <p>Jenkins and GitHub Actions</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <span class="service-dot coral">●</span>
+            <div>
+              <h3>Containerization</h3>
+              <p>Docker and Nginx Deployments</p>
+            </div>
+          </article>
+        </div>
+        <div class="help-content">
+          <h2>What do I help?</h2>
+          <p>I help teams deliver software faster with stable cloud systems, automated delivery pipelines, and repeatable deployment workflows.</p>
+          <p>From infrastructure provisioning to release automation, I focus on reliability, security, and performance at every stage.</p>
+          <ul class="help-list">
+            <li>Monitoring tool creation and observability setup.</li>
+            <li>Script creation for administrative and operational tasks.</li>
+            <li>Cloud cost optimization across workloads and environments.</li>
+            <li>Cloud security best practices and hardening standards.</li>
+            <li>End-to-end infrastructure automation using Terraform.</li>
+            <li>Configuration management using Python, PowerShell, Puppet, and Ansible.</li>
+          </ul>
+          <div class="counters">
+            <div>
+              <strong>15+</strong>
+              <span>Project Completed</span>
+            </div>
+            <div>
+              <strong>40%</strong>
+              <span>Faster Delivery Cycles</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="timeline-block reveal stagger-4">
+        <h2>My Work Experience</h2>
+        <div class="timeline">
+          <article>
+            <h3>DevOps Engineer - Freelance</h3>
+            <p>Thryum Tech Solutions | 2023 - Present</p>
+          </article>
+          <article>
+            <h3>Infrastructure and Automation</h3>
+            <p>Automated cloud deployments with Terraform and GitHub Actions, reducing manual effort and improving release consistency.</p>
+          </article>
+          <article>
+            <h3>Dev Test Engineer - DigitalVFC</h3>
+            <p>Tamil Nadu Government Project | 2022 - 2023. Built and tested backend API workflows for public digital infrastructure.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="works" class="works reveal stagger-5">
+        <div class="section-head">
+          <h2>My Latest Works</h2>
+          <a href="#">Explore Project Highlights</a>
+        </div>
+        <div class="work-grid">
+          <article class="work-card yellow" data-project="synthetic-monitoring">
+            <h3>Synthetic Monitoring System</h3>
+            <p>Real-time URL monitoring with graphical analytics</p>
+            <span class="explore-btn">Explore now →</span>
+          </article>
+          <article class="work-card yellow">
+            <h3>DigitalVFC</h3>
+            <p>Government Platform API and Testing</p>
+          </article>
+          <article class="work-card mint">
+            <h3>MERN Hosting</h3>
+            <p>AWS EC2 Deployment with PM2 and Nginx</p>
+          </article>
+          <article class="work-card sea">
+            <h3>Terraform CI/CD</h3>
+            <p>Provisioning and Automated Delivery Pipeline</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="notes" class="testimonials reveal stagger-6">
+        <h2>What clients say</h2>
+        <div class="quote-row">
+          <article>
+            <p>"Abijith streamlined our deployment process and cut release friction across environments."</p>
+            <span>Project Stakeholder</span>
+          </article>
+          <article>
+            <p>"Reliable infrastructure, clear automation, and fast issue resolution from start to finish."</p>
+            <span>Engineering Team Lead</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- Project Detail Modal -->
+      <div id="project-modal" class="modal">
+        <div class="modal-content">
+          <button class="modal-close">✕</button>
+          <div id="modal-body"></div>
+        </div>
+      </div>
+
+      <footer class="footer reveal">
+        <div>
+          <h2>Let&rsquo;s make something amazing together.</h2>
+          <p>Start by <a href="mailto:abijith@example.com">saying hi</a></p>
+        </div>
+        <ul>
+          <li>Based in India</li>
+          <li>LinkedIn: linkedin.com/in/abijith</li>
+          <li>abijith@example.com</li>
+        </ul>
+      </footer>
+    </main>
   </div>
 
-  <header class="topbar">
-    <a href="#home" class="brand">ABIJITH H</a>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#work">Work</a>
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+  <script>
+    const revealItems = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
 
-  <main>
-    <section id="home" class="hero reveal">
-      <div class="hero-grid">
-        <div>
-          <p class="kicker">DevOps Engineer | System Administrator</p>
-          <h1>Cloud infrastructure automation with reliability at the core.</h1>
-          <p class="lead">
-            I am Abijith H Kulasekharam. I build scalable AWS platforms using Terraform and Python, with strong focus on cost optimization, observability, and secure operations.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="mailto:habijith2002@gmail.com">Email Me</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/abijith-h" target="_blank" rel="noreferrer">LinkedIn</a>
-          </div>
-          <ul class="quick-info">
-            <li>Kanyakumari - 629161</li>
-            <li>+91 6383130674</li>
-            <li>habijith2002@gmail.com</li>
-          </ul>
-        </div>
-        <figure class="hero-visual">
-          <img src="assets/cloud-control.svg" alt="Cloud and infrastructure automation dashboard illustration" />
-        </figure>
-      </div>
-      <div class="stats-strip">
-        <article>
-          <h3>3+ Years</h3>
-          <p>Hands-on DevOps experience</p>
-        </article>
-        <article>
-          <h3>AWS + Terraform</h3>
-          <p>End-to-end IaC automation</p>
-        </article>
-        <article>
-          <h3>24x7 Reliability</h3>
-          <p>Observability and high availability</p>
-        </article>
-      </div>
-    </section>
+    revealItems.forEach((item) => observer.observe(item));
 
-    <section id="about" class="panel reveal">
-      <h2>About My Focus</h2>
-      <p class="section-note">
-        I specialize in turning manual cloud operations into automated and repeatable systems. My work combines infrastructure-as-code, monitoring, and secure deployment pipelines so teams can release faster with confidence.
-      </p>
-    </section>
+    // Project Modal Handler
+    const projectData = {
+      'synthetic-monitoring': {
+        title: 'Synthetic Monitoring System',
+        description: 'A comprehensive monitoring solution that continuously checks server endpoints to track availability, performance, and health status in real-time.',
+        overview: 'This system performs synthetic monitoring on URLs to detect response time anomalies, status code changes, and server availability issues. Results are stored in a persistent log for audit trails and historical analysis.',
+        technologies: ['Python', 'Flask/Node.js', 'PostgreSQL', 'Grafana', 'Prometheus', 'Linux Cron'],
+        features: [
+          'Real-time URL status monitoring (GET/POST requests)',
+          'Response time tracking and performance metrics',
+          'HTTP status code monitoring and alerting',
+          'Persistent log storage for audit compliance',
+          'Graphical dashboard showing URL status trends over time periods',
+          'Historical data analysis and reporting',
+          'Configurable monitoring intervals and thresholds',
+          'Error notifications and alert mechanisms'
+        ],
+        stats: [
+          { label: 'URLs Monitored', value: 'Multiple' },
+          { label: 'Data Retention', value: 'Long-term Audit Trail' },
+          { label: 'Update Frequency', value: 'Real-time' }
+        ]
+      }
+    };
 
-    <section id="gallery" class="panel reveal">
-      <h2>Cloud Infrastructure Visuals</h2>
-      <p class="section-note">Automatic sliding visuals highlighting infrastructure automation, CI/CD, and observability.</p>
-      <div class="auto-slider" id="auto-slider">
-        <div class="slides" id="slides-track">
-          <figure class="slide is-active">
-            <img src="assets/cloud-control.svg" alt="Cloud infrastructure automation command center" />
-          </figure>
-          <figure class="slide">
-            <img src="assets/pipeline-flow.svg" alt="Continuous integration and deployment pipeline" />
-          </figure>
-          <figure class="slide">
-            <img src="assets/observability-grid.svg" alt="Application observability and live metrics" />
-          </figure>
-        </div>
-        <div class="slider-dots" id="slider-dots" aria-label="Gallery slide selectors"></div>
-      </div>
-    </section>
+    const modal = document.getElementById('project-modal');
+    const modalBody = document.getElementById('modal-body');
+    const closeBtn = document.querySelector('.modal-close');
 
-    <section id="skills" class="panel reveal">
-      <h2>Skills & Interests</h2>
-      <p class="section-note">Core tools across cloud infrastructure, CI/CD, security, and platform reliability.</p>
-      <div class="tool-cloud" id="tool-cloud" aria-label="Floating tool icons">
-        <figure class="tool-badge">
-          <img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt="AWS logo" loading="lazy" />
-          <figcaption>AWS</figcaption>
-        </figure>
-        <figure class="tool-badge">
-          <img src="https://cdn.simpleicons.org/terraform/844FBA" alt="Terraform logo" loading="lazy" />
-          <figcaption>Terraform</figcaption>
-        </figure>
-        <figure class="tool-badge">
-          <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python logo" loading="lazy" />
-          <figcaption>Python</figcaption>
-        </figure>
-        <figure class="tool-badge">
-          <img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker logo" loading="lazy" />
-          <figcaption>Docker</figcaption>
-        </figure>
-        <figure class="tool-badge">
-          <img src="https://cdn.simpleicons.org/jenkins/D24939" alt="Jenkins logo" loading="lazy" />
-          <figcaption>Jenkins</figcaption>
-        </figure>
-        <figure class="tool-badge">
-          <img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions logo" loading="lazy" />
-          <figcaption>GitHub Actions</figcaption>
-        </figure>
-        <figure class="tool-badge">
-          <img src="https://cdn.simpleicons.org/datadog/632CA6" alt="Datadog logo" loading="lazy" />
-          <figcaption>Datadog</figcaption>
-        </figure>
-        <figure class="tool-badge">
-          <img src="https://cdn.simpleicons.org/nginx/009639" alt="Nginx logo" loading="lazy" />
-          <figcaption>Nginx</figcaption>
-        </figure>
-      </div>
-      <div class="chips" id="skills-grid">
-        <span>Terraform</span>
-        <span>Python</span>
-        <span>Flask</span>
-        <span>AWS</span>
-        <span>AWS Config</span>
-        <span>Lambda</span>
-        <span>PowerShell</span>
-        <span>GitHub Actions</span>
-        <span>Docker</span>
-        <span>Jenkins</span>
-        <span>Linux</span>
-        <span>Datadog</span>
-        <span>New Relic</span>
-        <span>Akamai</span>
-        <span>Cost Optimization</span>
-        <span>SQL</span>
-        <span>IIS</span>
-        <span>Nginx</span>
-        <span>Apache Web Server</span>
-        <span>Disaster Recovery</span>
-        <span>JIRA</span>
-        <span>ConnectWise</span>
-        <span>ServiceNow</span>
-      </div>
-    </section>
+    document.querySelectorAll('[data-project]').forEach(card => {
+      card.addEventListener('click', function() {
+        const projectId = this.getAttribute('data-project');
+        const project = projectData[projectId];
+        
+        if (project) {
+          const techList = project.technologies.map(tech => `<span class="tech-tag">${tech}</span>`).join('');
+          const featuresList = project.features.map(feature => `<li>${feature}</li>`).join('');
+          const statsList = project.stats.map(stat => `<div class="stat-item"><span class="stat-value">${stat.value}</span><span class="stat-label">${stat.label}</span></div>`).join('');
+          
+          modalBody.innerHTML = `
+            <h2>${project.title}</h2>
+            <p class="modal-description">${project.description}</p>
+            
+            <div class="modal-section">
+              <h3>Overview</h3>
+              <p>${project.overview}</p>
+            </div>
 
-    <section id="work" class="panel reveal">
-      <h2>Automation In Action</h2>
-      <p class="section-note">A visual snapshot of the kind of cloud engineering and platform automation I deliver.</p>
-      <div class="work-grid">
-        <article class="work-card tilt-card">
-          <img src="assets/pipeline-flow.svg" alt="CI/CD pipeline flow chart illustration" />
-          <h3>CI/CD Pipeline Engineering</h3>
-          <p>Automated build, test, deployment, and monitoring stages using GitHub Actions and Jenkins.</p>
-        </article>
-        <article class="work-card tilt-card">
-          <img src="assets/observability-grid.svg" alt="Observability dashboard with metrics and line charts" />
-          <h3>Observability Platforms</h3>
-          <p>Real-time monitoring strategy with Datadog, New Relic, and proactive alerting for uptime stability.</p>
-        </article>
-      </div>
-    </section>
+            <div class="modal-section">
+              <h3>Technologies Used</h3>
+              <div class="tech-stack">${techList}</div>
+            </div>
 
-    <section id="experience" class="panel reveal">
-      <h2>Professional Experience</h2>
-      <div class="timeline">
-        <article class="timeline-item">
-          <div class="timeline-meta">
-            <h3>Notified</h3>
-            <p>DevOps | System Administrator</p>
-            <time>Jun 2023 - Present</time>
-          </div>
-          <ul>
-            <li>Automated AWS infrastructure provisioning with Terraform for consistent and scalable deployments.</li>
-            <li>Monitored system performance, resolved issues, and implemented durable operational fixes.</li>
-            <li>Strengthened infrastructure security with robust access controls, encryption, and compliance automation.</li>
-            <li>Built custom Python automation that reduced manual operations, minimized errors, and lowered monitoring cost.</li>
-            <li>Migrated observability from New Relic to Datadog using Terraform-managed resources.</li>
-            <li>Partnered with development teams to streamline releases and ensure zero-downtime deployments.</li>
-            <li>Maintained high availability using Datadog, New Relic, and ELK for proactive incident response.</li>
-            <li>Ran compliance audits with AWS Config to detect non-compliant resources and enforce standards.</li>
-            <li>Used Akamai CDN for WAF protection and SSL/TLS certificate management to improve reliability and security.</li>
-          </ul>
-        </article>
+            <div class="modal-section">
+              <h3>Key Features</h3>
+              <ul class="features-list">${featuresList}</ul>
+            </div>
 
-        <article class="timeline-item">
-          <div class="timeline-meta">
-            <h3>Thrayam Tech Solutions</h3>
-            <p>Freelance | DevOps</p>
-            <time>Dec 2022 - May 2023</time>
-          </div>
-          <ul>
-            <li>Ensured high availability of MERN applications on NGINX and Django applications on Apache web server.</li>
-            <li>Implemented CI/CD pipelines using GitHub Actions and Jenkins for consistent release automation.</li>
-            <li>Automated conversion of complex datasets into optimized MongoDB JSON structures.</li>
-            <li>Designed end-to-end AWS infrastructure and server optimizations that reduced infrastructure cost.</li>
-            <li>Established automated backup strategies for high availability, data integrity, and error-free recovery.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+            <div class="modal-section">
+              <h3>Project Metrics</h3>
+              <div class="stats-grid">${statsList}</div>
+            </div>
+          `;
+          
+          modal.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        }
+      });
+    });
 
-    <section id="education" class="panel reveal split">
-      <div>
-        <h2>Education</h2>
-        <div class="card">
-          <h3>BSC Computer Technology</h3>
-          <p>2019 - 2022</p>
-          <p>Kongunadu Arts and Science College, Coimbatore</p>
-        </div>
-        <div class="card">
-          <h3>Higher Secondary School - Computer Science</h3>
-          <p>2019</p>
-          <p>Arunachalam Higher Secondary School, Thiruvattar</p>
-        </div>
-      </div>
-      <div>
-        <h2>Certifications & Trainings</h2>
-        <div class="card">
-          <ul>
-            <li>Terraform Associate (003)</li>
-            <li>AWS Cloud Practitioner</li>
-            <li>Python Fundamentals by ICT Academy</li>
-            <li>3 Months AWS Cloud Practitioner Training sponsored by Accenture</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+    closeBtn.addEventListener('click', function() {
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+    });
 
-    <section id="contact" class="panel reveal contact-panel">
-      <h2>Let us build resilient cloud platforms</h2>
-      <p>Open to DevOps and cloud infrastructure opportunities focused on automation, observability, and reliability.</p>
-      <div class="contact-links">
-        <a href="mailto:habijith2002@gmail.com">habijith2002@gmail.com</a>
-        <a href="tel:+916383130674">+91 6383130674</a>
-        <a href="https://www.linkedin.com/in/abijith-h" target="_blank" rel="noreferrer">linkedin.com/in/abijith-h</a>
-      </div>
-    </section>
-  </main>
-
-  <script src="script.js"></script>
+    modal.addEventListener('click', function(e) {
+      if (e.target === modal) {
+        modal.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    });
+  </script>
 </body>
 </html>
