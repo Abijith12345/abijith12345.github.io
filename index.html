@@ -260,34 +260,33 @@ AWS | Datadog | Terraform | Python | PowerShell | CI/CD
             <p>Real-time URL monitoring with graphical analytics</p>
             <span class="explore-btn">Explore now →</span>
           </article>
-          <article class="work-card yellow">
-            <h3>DigitalVFC</h3>
-            <p>Government Platform API and Testing</p>
+          <article class="work-card yellow" data-project="database-backup-management">
+            <h3>Database Backup Management System</h3>
+            <p>Automated MSSQL backup orchestration with S3 reporting</p>
+            <span class="explore-btn">Explore now →</span>
           </article>
-          <article class="work-card mint">
-            <h3>MERN Hosting</h3>
-            <p>AWS EC2 Deployment with PM2 and Nginx</p>
+          <article class="work-card sea" data-project="ssl-monitoring-alerting">
+            <h3>SSL Monitoring and Alerting Mechanism</h3>
+            <p>Real-time certificate visibility, expiry detection, and notifications</p>
+            <span class="explore-btn">Explore now →</span>
           </article>
-          <article class="work-card sea">
-            <h3>Terraform CI/CD</h3>
-            <p>Provisioning and Automated Delivery Pipeline</p>
+          <article class="work-card mint" data-project="ticket-management-system">
+            <h3>Ticket Management Analytics System</h3>
+            <p>Real-time SLA, MTTR, and team contribution insights from JSM</p>
+            <span class="explore-btn">Explore now →</span>
+          </article>
+          <article class="work-card mint" data-project="mern-end-to-end-hosting">
+            <h3>MERN Stack End-to-End Hosting</h3>
+            <p>Automated AWS deployment pipeline with PM2 and Nginx on Linux</p>
+            <span class="explore-btn">Explore now →</span>
+          </article>
+          <article class="work-card sea" data-project="internal-url-failure-detection">
+            <h3>Internal URL Failure Detection and RCA</h3>
+            <p>Automated service failure detection, root-cause analysis, and reporting</p>
+            <span class="explore-btn">Explore now →</span>
           </article>
             </div>
          </section>    
-      <section id="notes" class="testimonials reveal stagger-6">
-        <h2>What clients say</h2>
-        <div class="quote-row">
-          <article>
-            <p>"Abijith streamlined our deployment process and cut release friction across environments."</p>
-            <span>Project Stakeholder</span>
-          </article>
-          <article>
-            <p>"Reliable infrastructure, clear automation, and fast issue resolution from start to finish."</p>
-            <span>Engineering Team Lead</span>
-          </article>
-        </div>
-      </section>
-
       <!-- Project Detail Modal -->
       <div id="project-modal" class="modal">
         <div class="modal-content">
@@ -299,12 +298,12 @@ AWS | Datadog | Terraform | Python | PowerShell | CI/CD
       <footer class="footer reveal">
         <div>
           <h2>Let&rsquo;s make something amazing together.</h2>
-          <p>Start by <a href="mailto:abijith@example.com">saying hi</a></p>
+          <p>Start by <a href="mailto:habijith2002@gmail.com">saying hi</a></p>
         </div>
         <ul>
           <li>Based in India</li>
           <li>LinkedIn: linkedin.com/in/abijith</li>
-          <li>abijith@example.com</li>
+          <li>habijith2002@gmail.com</li>
         </ul>
       </footer>
     </main>
@@ -327,23 +326,122 @@ AWS | Datadog | Terraform | Python | PowerShell | CI/CD
     const projectData = {
       'synthetic-monitoring': {
         title: 'Synthetic Monitoring System',
-        description: 'A comprehensive monitoring solution that continuously checks server endpoints to track availability, performance, and health status in real-time.',
+        description: 'A comprehensive monitoring solution that continuously checks sites endpoints to track availability, performance, and health status in real-time.',
         overview: 'This system performs synthetic monitoring on URLs to detect response time anomalies, status code changes, and server availability issues. Results are stored in a persistent log for audit trails and historical analysis.',
-        technologies: ['Python', 'Flask/Node.js', 'PostgreSQL', 'Grafana', 'Prometheus', 'Linux Cron'],
+        technologies: ['Python', 'S3', 'AWS CLI', 'connectwise', 'Jira JSM', 'HTML/CSS/JS'],
         features: [
-          'Real-time URL status monitoring (GET/POST requests)',
+          'Real-time URL status monitoring and alerting to respective teams',
+          'Automated ticketing mechanism for detected issues integrated with Jira JSM',
           'Response time tracking and performance metrics',
           'HTTP status code monitoring and alerting',
           'Persistent log storage for audit compliance',
           'Graphical dashboard showing URL status trends over time periods',
           'Historical data analysis and reporting',
           'Configurable monitoring intervals and thresholds',
-          'Error notifications and alert mechanisms'
+          'Automated uptime monitoring and SLA reporting',
+          'Create a consolidated, responsive HTML page that shows the live status of all monitored URLs with real-time updates.'
         ],
         stats: [
-          { label: 'URLs Monitored', value: 'Multiple' },
+          { label: 'URLs Monitored', value: '4000 +' },
           { label: 'Data Retention', value: 'Long-term Audit Trail' },
-          { label: 'Update Frequency', value: 'Real-time' }
+          { label: 'Update Frequency', value: 'Real-time' },
+          { label: 'Alerting', value: 'Automated Ticketing & Notifications' },
+          { label: 'Performance Tracking', value: 'Response Time & Status Codes'}
+        ]
+      },
+      'database-backup-management': {
+        title: 'Database Backup Management System',
+        description: 'An end-to-end backup automation platform for Microsoft SQL Server environments with centralized reporting and retention management.',
+        overview: 'I built a complete system to manage SQL Server backups by hosting PowerShell and Python automation scripts on Windows Server. The workflow generates backups and logs, uploads them to Amazon S3 using AWS CLI, and produces a comprehensive daily status report. Cleanup tasks are automated, and script execution plus scheduled tasks are managed through Ansible.',
+        technologies: ['Amazon S3', 'AWS CLI', 'Windows Server', 'Microsoft SQL Server', 'PowerShell', 'Python', 'Ansible'],
+        features: [
+          'Automated full and log backup workflows for SQL Server instances',
+          'Backup and log archival to Amazon S3 for centralized storage',
+          'Daily backup status reporting with detailed execution summaries',
+          'Automated server-side cleanup and retention housekeeping',
+          'End-to-end scripting for scheduling, transfer, validation, and reporting',
+          'Centralized management of scripts and scheduled tasks through Ansible'
+        ],
+        stats: [
+          { label: 'Backup Type', value: 'Full + Log Backups' },
+          { label: 'Storage Target', value: 'Amazon S3' },
+          { label: 'Operations', value: 'Daily Automated Runs' }
+        ]
+      },
+      'ssl-monitoring-alerting': {
+        title: 'SSL Monitoring and Alerting Mechanism',
+        description: 'A certificate observability platform that tracks SSL health across multiple environments and proactively notifies teams before expiration.',
+        overview: 'This solution monitors multiple SSL certificate categories, including server-side certificates and website SSL certificates across environments. It identifies expiring certificates early, notifies the responsible teams, and supports periodic sign-off requests to validate monitored certificates against the inventory. A consolidated dashboard provides real-time certificate status tracking for operational visibility.',
+        technologies: ['Python', 'PowerShell', 'Windows Server', 'OpenSSL', 'SMTP Notifications', 'HTML/CSS/JS'],
+        features: [
+          'Monitoring for multiple certificate categories across different environments',
+          'Coverage for both server-side and website SSL certificates',
+          'Early detection of expiring certificates with proactive alerting',
+          'Automated notifications to the respective owner teams',
+          'Sign-off request workflow to validate monitored inventory coverage',
+          'Consolidated responsive page for real-time SSL certificate status tracking'
+        ],
+        stats: [
+          { label: 'Monitoring Scope', value: 'Multi-Environment SSL' },
+          { label: 'Alerting Mode', value: 'Proactive Expiry Notifications' },
+          { label: 'Visibility', value: 'Real-time Consolidated Dashboard' }
+        ]
+      },
+      'ticket-management-system': {
+        title: 'Ticket Management Analytics System',
+        description: 'An operational analytics system that tracks SLA and MTTR performance across teams using Jira Service Management ticket data.',
+        overview: 'Ticket metrics from Jira Service Management are stored in a database and transformed into real-time dashboards. The system provides visibility into each team member\'s contribution to incident management, helps assess team progress, and highlights process gaps that require action.',
+        technologies: ['Jira Service Management', 'SQL Database', 'Python', 'PowerShell', 'HTML/CSS/JS'],
+        features: [
+          'Real-time SLA and MTTR tracking across teams',
+          'Individual contributor analytics for incident management activity',
+          'Performance breakdown by environment and issue type',
+          'Custom filtering for team, assignee, priority, and time range',
+          'Trend views to measure team progress and operational maturity',
+          'Gap analysis dashboards to identify bottlenecks and improvement areas'
+        ],
+        stats: [
+          { label: 'Primary KPIs', value: 'SLA & MTTR' },
+          { label: 'Data Source', value: 'JSM Ticket Metrics' },
+          { label: 'Visibility', value: 'Real-time Team Dashboards' }
+        ]
+      },
+      'mern-end-to-end-hosting': {
+        title: 'MERN Stack End-to-End Hosting',
+        description: 'A complete deployment and hosting framework for MERN applications with automated CI/CD, scalable Linux runtime management, and AWS infrastructure provisioning.',
+        overview: 'I supported a startup team by designing and automating the end-to-end deployment lifecycle for MERN stack applications on Linux. The platform uses PM2 and Nginx to run and route frontend and backend services, while GitHub Actions handles continuous deployment. I also helped automate conversion of Excel-based source data into validated, database-ready records for MongoDB ingestion.',
+        technologies: ['AWS', 'Linux', 'GitHub Actions', 'PM2', 'Nginx', 'MongoDB', 'Node.js', 'React', 'Python'],
+        features: [
+          'End-to-end MERN application hosting on Linux infrastructure',
+          'Automated CI/CD pipelines using GitHub Actions',
+          'Process management with PM2 for reliable backend runtime',
+          'Nginx reverse proxy and routing for frontend and API services',
+          'Infrastructure setup and deployment automation in AWS',
+          'Automated conversion of Excel sheets into validated data for MongoDB ingestion'
+        ],
+        stats: [
+          { label: 'Deployment Model', value: 'Automated End-to-End CI/CD' },
+          { label: 'Runtime Stack', value: 'Linux + PM2 + Nginx' },
+          { label: 'Cloud Platform', value: 'AWS Infrastructure' }
+        ]
+      },
+      'internal-url-failure-detection': {
+        title: 'Internal URL Failure Detection and Root-Cause Automation',
+        description: 'An internal reliability mechanism that detects URL failures early, identifies the impacted service, and accelerates root-cause isolation and recovery.',
+        overview: 'I built an automated solution to continuously monitor internal URLs, detect failures, and map incidents to the problematic service. The workflow captures diagnostics to support root-cause analysis, assists with first-level triage, and helps teams resolve issues quickly. It also generates and sends comprehensive status reports describing URL health, detected issues, and remediation outcomes.',
+        technologies: ['IIS', 'PowerShell', 'Python', 'HTML/CSS/JS', 'SMTP', 'Windows Server'],
+        features: [
+          'Continuous monitoring of internal URLs across services',
+          'Automated failure detection with rapid anomaly identification',
+          'Service-level impact mapping to locate problematic components',
+          'Root-cause analysis support using diagnostic and health signals',
+          'Comprehensive reporting on URL status, issue details, and resolution updates',
+          'Early-alert mechanism that acts as first-line verification for operations teams'
+        ],
+        stats: [
+          { label: 'Primary Focus', value: 'Early Failure Detection' },
+          { label: 'Analysis Scope', value: 'Service-Level RCA' },
+          { label: 'Reporting', value: 'Automated Comprehensive Summaries' }
         ]
       }
     };
@@ -351,6 +449,9 @@ AWS | Datadog | Terraform | Python | PowerShell | CI/CD
     const modal = document.getElementById('project-modal');
     const modalBody = document.getElementById('modal-body');
     const closeBtn = document.querySelector('.modal-close');
+
+    // Keep modal outside card containers so it can center on the full viewport.
+    document.body.appendChild(modal);
 
     document.querySelectorAll('[data-project]').forEach(card => {
       card.addEventListener('click', function() {
