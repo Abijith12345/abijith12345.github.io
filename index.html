@@ -3,508 +3,352 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Abijith H | DevOps Engineer Portfolio</title>
+  <title>Abijith H | CloudOps &amp; SRE Engineer</title>
+  <meta name="description" content="Abijith H — CloudOps / SRE engineer with 3+ years designing scalable AWS & Azure infrastructure, Terraform automation, observability and reliability engineering.">
+  <meta name="theme-color" content="#05060f">
+  <meta property="og:title" content="Abijith H | CloudOps &amp; SRE Engineer">
+  <meta property="og:description" content="Scalable cloud infrastructure, automation, observability and reliability engineering.">
+  <meta property="og:image" content="me.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305060f'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='28' fill='%2300f0ff'%3EAH%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <div class="page-shell">
-    <main class="portfolio-card">
-      <header class="topbar reveal">
-        <a class="brand" href="#">Abijith H</a>
-        <nav class="menu">
-          <a href="#tools">Tools</a>
-          <a class="pill" href="#services">Services</a>
-          <a href="#works">Works</a>
-          <a href="#notes">Testimonials</a>
-          <a href="#experience">Experience</a>
-        </nav>
-        <div class="contact-chip">
-          <span>SRE | Cloud Operations</span>
-          <button class="icon-btn" aria-label="Call">↗</button>
-        </div>
-      </header>
-
-      <section class="hero reveal stagger-1">
-        <div class="hero-copy">
-          <p class="mail">habijith2002@gmail.com</p>
-          <h1>Hey There,<br>I&rsquo;m Abijith</h1>
-          <p class="lead">CloudOps Engineer with 3+ years of experience
-      designing scalable cloud infrastructure, automating deployments,
-      implementing observability solutions, and improving system reliability
-      across Cloud environments.</p>
-          <div class="experience-pill">
-            <strong>3</strong>
-            <span>YEARS<br>EXPERIENCE</span>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <div class="splash"></div>
-          <img src="me.png"  alt="Portrait">
-          <div class="badge">
-            <p>AWS</p>
-            <p>TERRAFORM</p>
-            <p>CLOUDOPS</p>
-            <p>AUTOMATION</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="tools" class="tools-cloud reveal stagger-2">
-        <h2>CloudOps Tool Stack</h2>
-        <p>Floating icons of platforms and tools I use for infrastructure, automation, observability, and operations.</p>
-        <div class="floating-tools" aria-label="CloudOps tool icons">
-          <article class="tool-pill"><img src="https://cdn.simpleicons.org/terraform/7B42BC" alt="Terraform"><span>Terraform</span></article>
-          <article class="tool-pill"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python"><span>Python</span></article>
-          <article class="tool-pill"><img src="https://cdn.simpleicons.org/datadog/632CA6" alt="Datadog"><span>Datadog</span></article>
-          <article class="tool-pill"><img src="https://cdn.simpleicons.org/newrelic/1CE783" alt="New Relic"><span>New Relic</span></article>
-          <article class="tool-pill"><img src="https://cdn.simpleicons.org/amazonaws/FF9900" alt="AWS"><span>AWS</span></article>
-          <article class="tool-pill"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker"><span>Docker</span></article>
-          <article class="tool-pill"><img src="https://cdn.simpleicons.org/kubernetes/326CE5" alt="Kubernetes"><span>Kubernetes</span></article>
-          <article class="tool-pill"><img src="https://cdn.simpleicons.org/jenkins/D24939" alt="Jenkins"><span>Jenkins</span></article>
-          <article class="tool-pill"><img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions"><span>GitHub Actions</span></article>
-          <article class="tool-pill"><img src="https://cdn.simpleicons.org/prometheus/E6522C" alt="Prometheus"><span>Prometheus</span></article>
-          <article class="tool-pill"><img src="https://cdn.simpleicons.org/grafana/F46800" alt="Grafana"><span>Grafana</span></article>
-          <article class="tool-pill"><img src="https://cdn.simpleicons.org/nginx/009639" alt="Nginx"><span>Nginx</span></article>
-        </div>
-      </section>
-
-      <section id="services" class="help-grid reveal stagger-3">
-        <h2>How I Can Help</h2>
-        <p>Key areas of expertise and services I offer to help businesses build and operate reliable, scalable, and efficient cloud platforms.</p>
-<div class="service-list">
-
-  <article class="service-card">
-    <span class="service-dot teal">●</span>
-    <div>
-      <h3>Cloud Infrastructure as Code</h3>
-      <p>Terraform | AWS | Azure</p>
+<body class="is-loading">
+  <!-- Boot loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-box">
+      <p class="loader-line"><span>&gt;</span> initializing cloud_ops.sys</p>
+      <p class="loader-line"><span>&gt;</span> provisioning infrastructure…</p>
+      <p class="loader-line"><span>&gt;</span> health checks: <em>ALL GREEN</em></p>
+      <div class="loader-bar"><i></i></div>
     </div>
-  </article>
-
-  <article class="service-card">
-    <span class="service-dot gold">●</span>
-    <div>
-      <h3>Reliable & Highly Available Platforms</h3>
-      <p>AWS | SRE | Cloud Operations</p>
-    </div>
-  </article>
-
-  <article class="service-card">
-    <span class="service-dot coral">●</span>
-    <div>
-      <h3>Automation & Observability</h3>
-      <p>Python | PowerShell | Datadog</p>
-    </div>
-  </article>
-
-  <article class="service-card">
-    <span class="service-dot teal">●</span>
-    <div>
-      <h3>CI/CD & Release Automation</h3>
-      <p>Jenkins | GitHub Actions | CodeDeploy</p>
-    </div>
-  </article>
-
-  <article class="service-card">
-    <span class="service-dot gold">●</span>
-    <div>
-      <h3>Cloud Cost Optimization</h3>
-      <p>AWS Cost Management & Governance</p>
-    </div>
-  </article>
-
-</div>
-
-  
-<div class="help-content">
-
-    <h2>What I Do</h2>
-
-    <p>
-        I design, automate, and manage secure, scalable, and highly available cloud platforms across AWS and Azure environments. My expertise spans Infrastructure as Code (IaC), cloud operations, observability, automation, security, and Site Reliability Engineering (SRE) practices.
-    </p>
-
-    <p>
-        I focus on reducing operational toil through automation, improving deployment reliability, enhancing system observability, optimizing cloud costs, and maintaining resilient production environments that support business growth.
-    </p>
-
-    <ul class="help-list">
-
-        <li>Infrastructure provisioning and lifecycle management using Terraform.</li>
-
-        <li>Configuration management and automation using Ansible and Ansible Tower.</li>
-
-        <li>CI/CD pipeline implementation using Jenkins, GitHub Actions, and AWS CodeDeploy.</li>
-
-        <li>Cloud monitoring and observability using Datadog, CloudWatch, New Relic, and ELK Stack.</li>
-
-        <li>Service reliability engineering through SLI, SLO, SLA, and error budget practices.</li>
-
-        <li>Incident response, root cause analysis (RCA), and continuous improvement initiatives.</li>
-
-        <li>Cloud security, governance, compliance monitoring, and vulnerability remediation.</li>
-
-        <li>AWS Config and Lambda-based compliance automation and policy enforcement.</li>
-
-        <li>Identity and Access Management (IAM) following least-privilege access principles.</li>
-
-        <li>Cloud cost optimization and resource governance across production workloads.</li>
-
-        <li>Automated backup, disaster recovery, and business continuity solutions.</li>
-
-        <li>Python and PowerShell scripting to eliminate repetitive operational tasks.</li>
-
-        <li>Monitoring infrastructure as code using Terraform and Datadog integrations.</li>
-
-        <li>High-availability architecture design and operational excellence initiatives.</li>
-
-    </ul>
-
-    <div class="counters">
-
-        <div>
-            <strong>20+</strong>
-            <span>Projects Delivered</span>
-        </div>
-
-        <div>
-            <strong>60%</strong>
-            <span>Operational Tasks Automated</span>
-        </div>
-
-        <div>
-            <strong>99.9%</strong>
-            <span>Reliability & Availability Focus</span>
-        </div>
-
-    </div>
-
-</div>
-
-</section>
-      <section id="experience" class="timeline-block reveal stagger-4">
-       <h2>Professional Experience</h2>
-
-<div class="timeline">
-
-<article>
-<h3>Senior System Administrator - CloudOps</h3>
-
-<p>
-AWS | Azure | Terraform | Ansible | EKS | IAM | Compliance
-</p>
-
-<ul>
-<li>Owned and managed AWS and Azure cloud infrastructure.</li>
-
-<li>Provisioned and maintained infrastructure using Terraform and Ansible.</li>
-
-<li>Managed EKS upgrades, lifecycle management and platform maintenance.</li>
-
-<li>Implemented AWS Config and Lambda based compliance monitoring.</li>
-
-<li>Managed IAM access controls using least privilege principles.</li>
-
-<li>Built automated database backup platform with Terraform and Ansible Tower.</li>
-
-<li>Performed cloud cost optimization and governance initiatives.</li>
-
-<li>Maintained secure and compliant cloud environments.</li>
-</ul>
-
-</article>
-
-<article>
-
-<h3>System Administrator - AMG</h3>
-
-<p>
-AWS | Datadog | Terraform | Python | PowerShell | CI/CD
-</p>
-
-<ul>
-
-<li>Built and managed Datadog monitoring infrastructure through Terraform.</li>
-
-<li>Led migration of enterprise monitoring from New Relic to Datadog.</li>
-
-<li>Developed Python and PowerShell automation solutions.</li>
-
-<li>Implemented SLIs, SLOs and SLA monitoring.</li>
-
-<li>Supported incident response, RCA and service reliability improvements.</li>
-
-<li>Maintained Jenkins, GitHub and AWS CodeDeploy deployment pipelines.</li>
-
-<li>Implemented backup and disaster recovery strategies.</li>
-
-<li>Improved observability using Datadog, CloudWatch and ELK Stack.</li>
-
-</ul>
-
-</article>
-<article> <h3>DevOps Engineer (Part-Time) - Thryum Tech Solutions</h3> <p> AWS | NGINX | GitHub Actions | MongoDB | MERN Stack </p> <ul> <li>Ensured high availability and reliability of MERN stack applications hosted on NGINX.</li> <li>Implemented automated CI/CD pipelines using GitHub Actions for streamlined deployments.</li> <li>Managed application hosting, deployment automation, and operational monitoring.</li> <li>Optimized deployment workflows, reducing manual intervention and improving release consistency.</li> <li>Automated transformation of complex datasets into optimized MongoDB JSON structures.</li> <li>Improved data processing efficiency and streamlined database ingestion workflows.</li> <li>Supported infrastructure maintenance, troubleshooting, and application performance optimization.</li> </ul> </article>
-
-</div>
-      <section id="works" class="works reveal stagger-5">
-        <div class="section-head">
-          <h2>My Latest Works</h2>
-          <a href="#">Explore Project Highlights</a>
-</div>
-        <div class="work-grid">
-          <article class="work-card yellow" data-project="synthetic-monitoring">
-            <h3>Synthetic Monitoring System</h3>
-            <p>Real-time URL monitoring with graphical analytics</p>
-            <span class="explore-btn">Explore now →</span>
-          </article>
-          <article class="work-card yellow" data-project="database-backup-management">
-            <h3>Database Backup Management System</h3>
-            <p>Automated MSSQL backup orchestration with S3 reporting</p>
-            <span class="explore-btn">Explore now →</span>
-          </article>
-          <article class="work-card sea" data-project="ssl-monitoring-alerting">
-            <h3>SSL Monitoring and Alerting Mechanism</h3>
-            <p>Real-time certificate visibility, expiry detection, and notifications</p>
-            <span class="explore-btn">Explore now →</span>
-          </article>
-          <article class="work-card mint" data-project="ticket-management-system">
-            <h3>Ticket Management Analytics System</h3>
-            <p>Real-time SLA, MTTR, and team contribution insights from JSM</p>
-            <span class="explore-btn">Explore now →</span>
-          </article>
-          <article class="work-card mint" data-project="mern-end-to-end-hosting">
-            <h3>MERN Stack End-to-End Hosting</h3>
-            <p>Automated AWS deployment pipeline with PM2 and Nginx on Linux</p>
-            <span class="explore-btn">Explore now →</span>
-          </article>
-          <article class="work-card sea" data-project="internal-url-failure-detection">
-            <h3>Internal URL Failure Detection and RCA</h3>
-            <p>Automated service failure detection, root-cause analysis, and reporting</p>
-            <span class="explore-btn">Explore now →</span>
-          </article>
-            </div>
-         </section>    
-      <!-- Project Detail Modal -->
-      <div id="project-modal" class="modal">
-        <div class="modal-content">
-          <button class="modal-close">✕</button>
-          <div id="modal-body"></div>
-        </div>
-      </div>
-
-      <footer class="footer reveal">
-        <div>
-          <h2>Let&rsquo;s make something amazing together.</h2>
-          <p>Start by <a href="mailto:habijith2002@gmail.com">saying hi</a></p>
-        </div>
-        <ul>
-          <li>Based in India</li>
-          <li>LinkedIn: linkedin.com/in/abijith</li>
-          <li>habijith2002@gmail.com</li>
-        </ul>
-      </footer>
-    </main>
   </div>
 
-  <script>
-    const revealItems = document.querySelectorAll('.reveal');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in-view');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.15 });
+  <!-- Background layers -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+    <div class="bg-grid"></div>
+    <canvas id="net-canvas"></canvas>
+    <div class="bg-noise"></div>
+  </div>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-    revealItems.forEach((item) => observer.observe(item));
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a class="logo" href="#top" aria-label="Home">
+      <span class="logo-mark">AH</span><span class="logo-text">Abijith<span>.</span>H</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Primary">
+      <a href="#tools">Stack</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#works">Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-sm btn-glow nav-cta" href="mailto:habijith2002@gmail.com">Hire me</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
 
-    // Project Modal Handler
-    const projectData = {
-      'synthetic-monitoring': {
-        title: 'Synthetic Monitoring System',
-        description: 'A comprehensive monitoring solution that continuously checks sites endpoints to track availability, performance, and health status in real-time.',
-        overview: 'This system performs synthetic monitoring on URLs to detect response time anomalies, status code changes, and server availability issues. Results are stored in a persistent log for audit trails and historical analysis.',
-        technologies: ['Python', 'S3', 'AWS CLI', 'connectwise', 'Jira JSM', 'HTML/CSS/JS'],
-        features: [
-          'Real-time URL status monitoring and alerting to respective teams',
-          'Automated ticketing mechanism for detected issues integrated with Jira JSM',
-          'Response time tracking and performance metrics',
-          'HTTP status code monitoring and alerting',
-          'Persistent log storage for audit compliance',
-          'Graphical dashboard showing URL status trends over time periods',
-          'Historical data analysis and reporting',
-          'Configurable monitoring intervals and thresholds',
-          'Automated uptime monitoring and SLA reporting',
-          'Create a consolidated, responsive HTML page that shows the live status of all monitored URLs with real-time updates.'
-        ],
-        stats: [
-          { label: 'URLs Monitored', value: '4000 +' },
-          { label: 'Data Retention', value: 'Long-term Audit Trail' },
-          { label: 'Update Frequency', value: 'Real-time' },
-          { label: 'Alerting', value: 'Automated Ticketing & Notifications' },
-          { label: 'Performance Tracking', value: 'Response Time & Status Codes'}
-        ]
-      },
-      'database-backup-management': {
-        title: 'Database Backup Management System',
-        description: 'An end-to-end backup automation platform for Microsoft SQL Server environments with centralized reporting and retention management.',
-        overview: 'I built a complete system to manage SQL Server backups by hosting PowerShell and Python automation scripts on Windows Server. The workflow generates backups and logs, uploads them to Amazon S3 using AWS CLI, and produces a comprehensive daily status report. Cleanup tasks are automated, and script execution plus scheduled tasks are managed through Ansible.',
-        technologies: ['Amazon S3', 'AWS CLI', 'Windows Server', 'Microsoft SQL Server', 'PowerShell', 'Python', 'Ansible'],
-        features: [
-          'Automated full and log backup workflows for SQL Server instances',
-          'Backup and log archival to Amazon S3 for centralized storage',
-          'Daily backup status reporting with detailed execution summaries',
-          'Automated server-side cleanup and retention housekeeping',
-          'End-to-end scripting for scheduling, transfer, validation, and reporting',
-          'Centralized management of scripts and scheduled tasks through Ansible'
-        ],
-        stats: [
-          { label: 'Backup Type', value: 'Full + Log Backups' },
-          { label: 'Storage Target', value: 'Amazon S3' },
-          { label: 'Operations', value: 'Daily Automated Runs' }
-        ]
-      },
-      'ssl-monitoring-alerting': {
-        title: 'SSL Monitoring and Alerting Mechanism',
-        description: 'A certificate observability platform that tracks SSL health across multiple environments and proactively notifies teams before expiration.',
-        overview: 'This solution monitors multiple SSL certificate categories, including server-side certificates and website SSL certificates across environments. It identifies expiring certificates early, notifies the responsible teams, and supports periodic sign-off requests to validate monitored certificates against the inventory. A consolidated dashboard provides real-time certificate status tracking for operational visibility.',
-        technologies: ['Python', 'PowerShell', 'Windows Server', 'OpenSSL', 'SMTP Notifications', 'HTML/CSS/JS'],
-        features: [
-          'Monitoring for multiple certificate categories across different environments',
-          'Coverage for both server-side and website SSL certificates',
-          'Early detection of expiring certificates with proactive alerting',
-          'Automated notifications to the respective owner teams',
-          'Sign-off request workflow to validate monitored inventory coverage',
-          'Consolidated responsive page for real-time SSL certificate status tracking'
-        ],
-        stats: [
-          { label: 'Monitoring Scope', value: 'Multi-Environment SSL' },
-          { label: 'Alerting Mode', value: 'Proactive Expiry Notifications' },
-          { label: 'Visibility', value: 'Real-time Consolidated Dashboard' }
-        ]
-      },
-      'ticket-management-system': {
-        title: 'Ticket Management Analytics System',
-        description: 'An operational analytics system that tracks SLA and MTTR performance across teams using Jira Service Management ticket data.',
-        overview: 'Ticket metrics from Jira Service Management are stored in a database and transformed into real-time dashboards. The system provides visibility into each team member\'s contribution to incident management, helps assess team progress, and highlights process gaps that require action.',
-        technologies: ['Jira Service Management', 'SQL Database', 'Python', 'PowerShell', 'HTML/CSS/JS'],
-        features: [
-          'Real-time SLA and MTTR tracking across teams',
-          'Individual contributor analytics for incident management activity',
-          'Performance breakdown by environment and issue type',
-          'Custom filtering for team, assignee, priority, and time range',
-          'Trend views to measure team progress and operational maturity',
-          'Gap analysis dashboards to identify bottlenecks and improvement areas'
-        ],
-        stats: [
-          { label: 'Primary KPIs', value: 'SLA & MTTR' },
-          { label: 'Data Source', value: 'JSM Ticket Metrics' },
-          { label: 'Visibility', value: 'Real-time Team Dashboards' }
-        ]
-      },
-      'mern-end-to-end-hosting': {
-        title: 'MERN Stack End-to-End Hosting',
-        description: 'A complete deployment and hosting framework for MERN applications with automated CI/CD, scalable Linux runtime management, and AWS infrastructure provisioning.',
-        overview: 'I supported a startup team by designing and automating the end-to-end deployment lifecycle for MERN stack applications on Linux. The platform uses PM2 and Nginx to run and route frontend and backend services, while GitHub Actions handles continuous deployment. I also helped automate conversion of Excel-based source data into validated, database-ready records for MongoDB ingestion.',
-        technologies: ['AWS', 'Linux', 'GitHub Actions', 'PM2', 'Nginx', 'MongoDB', 'Node.js', 'React', 'Python'],
-        features: [
-          'End-to-end MERN application hosting on Linux infrastructure',
-          'Automated CI/CD pipelines using GitHub Actions',
-          'Process management with PM2 for reliable backend runtime',
-          'Nginx reverse proxy and routing for frontend and API services',
-          'Infrastructure setup and deployment automation in AWS',
-          'Automated conversion of Excel sheets into validated data for MongoDB ingestion'
-        ],
-        stats: [
-          { label: 'Deployment Model', value: 'Automated End-to-End CI/CD' },
-          { label: 'Runtime Stack', value: 'Linux + PM2 + Nginx' },
-          { label: 'Cloud Platform', value: 'AWS Infrastructure' }
-        ]
-      },
-      'internal-url-failure-detection': {
-        title: 'Internal URL Failure Detection and Root-Cause Automation',
-        description: 'An internal reliability mechanism that detects URL failures early, identifies the impacted service, and accelerates root-cause isolation and recovery.',
-        overview: 'I built an automated solution to continuously monitor internal URLs, detect failures, and map incidents to the problematic service. The workflow captures diagnostics to support root-cause analysis, assists with first-level triage, and helps teams resolve issues quickly. It also generates and sends comprehensive status reports describing URL health, detected issues, and remediation outcomes.',
-        technologies: ['IIS', 'PowerShell', 'Python', 'HTML/CSS/JS', 'SMTP', 'Windows Server'],
-        features: [
-          'Continuous monitoring of internal URLs across services',
-          'Automated failure detection with rapid anomaly identification',
-          'Service-level impact mapping to locate problematic components',
-          'Root-cause analysis support using diagnostic and health signals',
-          'Comprehensive reporting on URL status, issue details, and resolution updates',
-          'Early-alert mechanism that acts as first-line verification for operations teams'
-        ],
-        stats: [
-          { label: 'Primary Focus', value: 'Early Failure Detection' },
-          { label: 'Analysis Scope', value: 'Service-Level RCA' },
-          { label: 'Reporting', value: 'Automated Comprehensive Summaries' }
-        ]
-      }
-    };
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="status-chip reveal"><i class="pulse-dot"></i> SRE &nbsp;|&nbsp; Cloud Operations &nbsp;·&nbsp; Open to opportunities</p>
+        <h1 class="hero-title reveal">
+          <span class="hero-hi">Hey there, I&rsquo;m</span>
+          <span class="glitch" data-text="ABIJITH">ABIJITH</span>
+        </h1>
+        <p class="hero-role reveal mono">
+          <span class="prompt">~$</span> <span id="role-typer"></span><span class="caret" aria-hidden="true"></span>
+        </p>
+        <p class="lead reveal">CloudOps Engineer with 3+ years of experience designing scalable cloud infrastructure,
+          automating deployments, implementing observability solutions, and improving system reliability across cloud environments.</p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-glow" href="#works">View projects <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="mailto:habijith2002@gmail.com">habijith2002@gmail.com</a>
+        </div>
+        <ul class="hero-stats reveal">
+          <li><strong class="counter" data-target="3" data-suffix="+">0</strong><span>Years experience</span></li>
+          <li><strong class="counter" data-target="20" data-suffix="+">0</strong><span>Projects delivered</span></li>
+          <li><strong class="counter" data-target="4000" data-suffix="+">0</strong><span>URLs monitored</span></li>
+        </ul>
+      </div>
 
-    const modal = document.getElementById('project-modal');
-    const modalBody = document.getElementById('modal-body');
-    const closeBtn = document.querySelector('.modal-close');
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-1" aria-hidden="true"></div>
+        <div class="orbit orbit-2" aria-hidden="true"></div>
+        <div class="holo-frame tilt">
+          <img src="me.jpg" alt="Portrait of Abijith H" width="720" height="1279">
+          <div class="holo-scan" aria-hidden="true"></div>
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+          <div class="holo-id mono">
+            <span>ID: AH-2002</span>
+            <span class="ok">● ONLINE</span>
+          </div>
+        </div>
+        <span class="float-chip chip-1 mono">AWS</span>
+        <span class="float-chip chip-2 mono">TERRAFORM</span>
+        <span class="float-chip chip-3 mono">CLOUDOPS</span>
+        <span class="float-chip chip-4 mono">AUTOMATION</span>
+      </div>
 
-    // Keep modal outside card containers so it can center on the full viewport.
-    document.body.appendChild(modal);
+      <a class="scroll-hint" href="#tools" aria-label="Scroll down"><span></span></a>
+    </section>
 
-    document.querySelectorAll('[data-project]').forEach(card => {
-      card.addEventListener('click', function() {
-        const projectId = this.getAttribute('data-project');
-        const project = projectData[projectId];
-        
-        if (project) {
-          const techList = project.technologies.map(tech => `<span class="tech-tag">${tech}</span>`).join('');
-          const featuresList = project.features.map(feature => `<li>${feature}</li>`).join('');
-          const statsList = project.stats.map(stat => `<div class="stat-item"><span class="stat-value">${stat.value}</span><span class="stat-label">${stat.label}</span></div>`).join('');
-          
-          modalBody.innerHTML = `
-            <h2>${project.title}</h2>
-            <p class="modal-description">${project.description}</p>
-            
-            <div class="modal-section">
-              <h3>Overview</h3>
-              <p>${project.overview}</p>
-            </div>
+    <!-- TOOLS -->
+    <section id="tools" class="section">
+      <header class="section-head reveal">
+        <p class="eyebrow mono">// 01 — stack</p>
+        <h2>CloudOps Tool Stack</h2>
+        <p class="section-sub">Platforms and tools I use for infrastructure, automation, observability, and operations.</p>
+      </header>
+      <div class="marquee reveal" aria-label="CloudOps tools">
+        <div class="marquee-track">
+          <span class="tool"><img src="https://cdn.simpleicons.org/terraform/7B42BC" alt="" loading="lazy">Terraform</span>
+          <span class="tool"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" loading="lazy">Python</span>
+          <span class="tool"><img src="https://cdn.simpleicons.org/datadog/9b6bff" alt="" loading="lazy">Datadog</span>
+          <span class="tool"><img src="https://cdn.simpleicons.org/newrelic/1CE783" alt="" loading="lazy">New Relic</span>
+          <span class="tool"><img src="https://cdn.simpleicons.org/ansible/ffffff" alt="" loading="lazy">Ansible</span>
+          <span class="tool"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="" loading="lazy">Docker</span>
+          <span class="tool"><img src="https://cdn.simpleicons.org/kubernetes/326CE5" alt="" loading="lazy">Kubernetes</span>
+        </div>
+      </div>
+      <div class="marquee marquee-reverse reveal" aria-hidden="true">
+        <div class="marquee-track">
+          <span class="tool"><img src="https://cdn.simpleicons.org/jenkins/D24939" alt="" loading="lazy">Jenkins</span>
+          <span class="tool"><img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="" loading="lazy">GitHub Actions</span>
+          <span class="tool"><img src="https://cdn.simpleicons.org/prometheus/E6522C" alt="" loading="lazy">Prometheus</span>
+          <span class="tool"><img src="https://cdn.simpleicons.org/grafana/F46800" alt="" loading="lazy">Grafana</span>
+          <span class="tool"><img src="https://cdn.simpleicons.org/nginx/009639" alt="" loading="lazy">Nginx</span>
+          <span class="tool"><img src="https://cdn.simpleicons.org/linux/FCC624" alt="" loading="lazy">Linux</span>
+          <span class="tool"><img src="https://cdn.simpleicons.org/mongodb/47A248" alt="" loading="lazy">MongoDB</span>
+        </div>
+      </div>
+    </section>
 
-            <div class="modal-section">
-              <h3>Technologies Used</h3>
-              <div class="tech-stack">${techList}</div>
-            </div>
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <header class="section-head reveal">
+        <p class="eyebrow mono">// 02 — services</p>
+        <h2>How I Can Help</h2>
+        <p class="section-sub">Key areas of expertise to help businesses build and operate reliable, scalable, and efficient cloud platforms.</p>
+      </header>
+      <div class="service-grid">
+        <article class="glass-card service-card reveal">
+          <span class="card-index mono">01</span>
+          <div class="service-icon" aria-hidden="true">⌬</div>
+          <h3>Cloud Infrastructure as Code</h3>
+          <p class="mono">Terraform · AWS · Azure</p>
+        </article>
+        <article class="glass-card service-card reveal">
+          <span class="card-index mono">02</span>
+          <div class="service-icon" aria-hidden="true">◈</div>
+          <h3>Reliable &amp; Highly Available Platforms</h3>
+          <p class="mono">AWS · SRE · Cloud Operations</p>
+        </article>
+        <article class="glass-card service-card reveal">
+          <span class="card-index mono">03</span>
+          <div class="service-icon" aria-hidden="true">◉</div>
+          <h3>Automation &amp; Observability</h3>
+          <p class="mono">Python · PowerShell · Datadog</p>
+        </article>
+        <article class="glass-card service-card reveal">
+          <span class="card-index mono">04</span>
+          <div class="service-icon" aria-hidden="true">⟳</div>
+          <h3>CI/CD &amp; Release Automation</h3>
+          <p class="mono">Jenkins · GitHub Actions · CodeDeploy</p>
+        </article>
+        <article class="glass-card service-card reveal">
+          <span class="card-index mono">05</span>
+          <div class="service-icon" aria-hidden="true">◇</div>
+          <h3>Cloud Cost Optimization</h3>
+          <p class="mono">AWS Cost Management · Governance</p>
+        </article>
+      </div>
+    </section>
 
-            <div class="modal-section">
-              <h3>Key Features</h3>
-              <ul class="features-list">${featuresList}</ul>
-            </div>
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="about-copy reveal">
+        <p class="eyebrow mono">// 03 — about</p>
+        <h2>What I Do</h2>
+        <p>I design, automate, and manage secure, scalable, and highly available cloud platforms across AWS and Azure environments.
+          My expertise spans Infrastructure as Code (IaC), cloud operations, observability, automation, security, and Site Reliability Engineering (SRE) practices.</p>
+        <p>I focus on reducing operational toil through automation, improving deployment reliability, enhancing system observability,
+          optimizing cloud costs, and maintaining resilient production environments that support business growth.</p>
+        <div class="metrics">
+          <div class="metric"><strong class="counter" data-target="20" data-suffix="+">0</strong><span>Projects delivered</span></div>
+          <div class="metric"><strong class="counter" data-target="60" data-suffix="%">0</strong><span>Ops tasks automated</span></div>
+          <div class="metric"><strong class="counter" data-target="99.9" data-decimals="1" data-suffix="%">0</strong><span>Reliability focus</span></div>
+        </div>
+      </div>
+      <div class="terminal glass-card reveal">
+        <div class="terminal-bar"><i></i><i></i><i></i><span class="mono">abijith@cloudops: ~/capabilities</span></div>
+        <ul class="terminal-body mono">
+          <li>Infrastructure provisioning and lifecycle management using Terraform.</li>
+          <li>Configuration management and automation using Ansible and Ansible Tower.</li>
+          <li>CI/CD pipelines using Jenkins, GitHub Actions, and AWS CodeDeploy.</li>
+          <li>Monitoring and observability using Datadog, CloudWatch, New Relic, and ELK Stack.</li>
+          <li>Service reliability through SLI, SLO, SLA, and error budget practices.</li>
+          <li>Incident response, root cause analysis (RCA), and continuous improvement.</li>
+          <li>Cloud security, governance, compliance monitoring, and vulnerability remediation.</li>
+          <li>AWS Config and Lambda-based compliance automation and policy enforcement.</li>
+          <li>IAM following least-privilege access principles.</li>
+          <li>Cloud cost optimization and resource governance across production workloads.</li>
+          <li>Automated backup, disaster recovery, and business continuity solutions.</li>
+          <li>Python and PowerShell scripting to eliminate repetitive operational tasks.</li>
+          <li>Monitoring infrastructure as code using Terraform and Datadog integrations.</li>
+          <li>High-availability architecture design and operational excellence initiatives.</li>
+        </ul>
+      </div>
+    </section>
 
-            <div class="modal-section">
-              <h3>Project Metrics</h3>
-              <div class="stats-grid">${statsList}</div>
-            </div>
-          `;
-          
-          modal.classList.add('active');
-          document.body.style.overflow = 'hidden';
-        }
-      });
-    });
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <header class="section-head reveal">
+        <p class="eyebrow mono">// 04 — experience</p>
+        <h2>Professional Experience</h2>
+      </header>
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <div class="glass-card">
+            <h3>Senior System Administrator — CloudOps</h3>
+            <div class="tags"><span>AWS</span><span>Azure</span><span>Terraform</span><span>Ansible</span><span>EKS</span><span>IAM</span><span>Compliance</span></div>
+            <ul class="bullets">
+              <li>Owned and managed AWS and Azure cloud infrastructure.</li>
+              <li>Provisioned and maintained infrastructure using Terraform and Ansible.</li>
+              <li>Managed EKS upgrades, lifecycle management and platform maintenance.</li>
+              <li>Implemented AWS Config and Lambda based compliance monitoring.</li>
+              <li>Managed IAM access controls using least privilege principles.</li>
+              <li>Built automated database backup platform with Terraform and Ansible Tower.</li>
+              <li>Performed cloud cost optimization and governance initiatives.</li>
+              <li>Maintained secure and compliant cloud environments.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="glass-card">
+            <h3>System Administrator — AMG</h3>
+            <div class="tags"><span>AWS</span><span>Datadog</span><span>Terraform</span><span>Python</span><span>PowerShell</span><span>CI/CD</span></div>
+            <ul class="bullets">
+              <li>Built and managed Datadog monitoring infrastructure through Terraform.</li>
+              <li>Led migration of enterprise monitoring from New Relic to Datadog.</li>
+              <li>Developed Python and PowerShell automation solutions.</li>
+              <li>Implemented SLIs, SLOs and SLA monitoring.</li>
+              <li>Supported incident response, RCA and service reliability improvements.</li>
+              <li>Maintained Jenkins, GitHub and AWS CodeDeploy deployment pipelines.</li>
+              <li>Implemented backup and disaster recovery strategies.</li>
+              <li>Improved observability using Datadog, CloudWatch and ELK Stack.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="glass-card">
+            <h3>DevOps Engineer (Part-Time) — Thryum Tech Solutions</h3>
+            <div class="tags"><span>AWS</span><span>NGINX</span><span>GitHub Actions</span><span>MongoDB</span><span>MERN Stack</span></div>
+            <ul class="bullets">
+              <li>Ensured high availability and reliability of MERN stack applications hosted on NGINX.</li>
+              <li>Implemented automated CI/CD pipelines using GitHub Actions for streamlined deployments.</li>
+              <li>Managed application hosting, deployment automation, and operational monitoring.</li>
+              <li>Optimized deployment workflows, reducing manual intervention and improving release consistency.</li>
+              <li>Automated transformation of complex datasets into optimized MongoDB JSON structures.</li>
+              <li>Improved data processing efficiency and streamlined database ingestion workflows.</li>
+              <li>Supported infrastructure maintenance, troubleshooting, and application performance optimization.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
 
-    closeBtn.addEventListener('click', function() {
-      modal.classList.remove('active');
-      document.body.style.overflow = '';
-    });
+    <!-- WORKS -->
+    <section id="works" class="section">
+      <header class="section-head reveal">
+        <p class="eyebrow mono">// 05 — works</p>
+        <h2>My Latest Works</h2>
+        <p class="section-sub">Select a project to open its full mission briefing.</p>
+      </header>
+      <div class="work-grid">
+        <button class="glass-card work-card reveal" data-project="synthetic-monitoring" style="--hue: 190">
+          <span class="card-index mono">P/01</span>
+          <h3>Synthetic Monitoring System</h3>
+          <p>Real-time URL monitoring with graphical analytics</p>
+          <span class="explore mono">Explore <span aria-hidden="true">→</span></span>
+        </button>
+        <button class="glass-card work-card reveal" data-project="database-backup-management" style="--hue: 265">
+          <span class="card-index mono">P/02</span>
+          <h3>Database Backup Management System</h3>
+          <p>Automated MSSQL backup orchestration with S3 reporting</p>
+          <span class="explore mono">Explore <span aria-hidden="true">→</span></span>
+        </button>
+        <button class="glass-card work-card reveal" data-project="ssl-monitoring-alerting" style="--hue: 320">
+          <span class="card-index mono">P/03</span>
+          <h3>SSL Monitoring and Alerting Mechanism</h3>
+          <p>Real-time certificate visibility, expiry detection, and notifications</p>
+          <span class="explore mono">Explore <span aria-hidden="true">→</span></span>
+        </button>
+        <button class="glass-card work-card reveal" data-project="ticket-management-system" style="--hue: 160">
+          <span class="card-index mono">P/04</span>
+          <h3>Ticket Management Analytics System</h3>
+          <p>Real-time SLA, MTTR, and team contribution insights from JSM</p>
+          <span class="explore mono">Explore <span aria-hidden="true">→</span></span>
+        </button>
+        <button class="glass-card work-card reveal" data-project="mern-end-to-end-hosting" style="--hue: 40">
+          <span class="card-index mono">P/05</span>
+          <h3>MERN Stack End-to-End Hosting</h3>
+          <p>Automated AWS deployment pipeline with PM2 and Nginx on Linux</p>
+          <span class="explore mono">Explore <span aria-hidden="true">→</span></span>
+        </button>
+        <button class="glass-card work-card reveal" data-project="internal-url-failure-detection" style="--hue: 220">
+          <span class="card-index mono">P/06</span>
+          <h3>Internal URL Failure Detection and RCA</h3>
+          <p>Automated service failure detection, root-cause analysis, and reporting</p>
+          <span class="explore mono">Explore <span aria-hidden="true">→</span></span>
+        </button>
+      </div>
+    </section>
 
-    modal.addEventListener('click', function(e) {
-      if (e.target === modal) {
-        modal.classList.remove('active');
-        document.body.style.overflow = '';
-      }
-    });
-  </script>
+    <!-- CONTACT -->
+    <section id="contact" class="section contact reveal">
+      <div class="contact-card glass-card">
+        <p class="eyebrow mono">// 06 — contact</p>
+        <h2>Let&rsquo;s build something <span class="grad-text">amazing</span> together.</h2>
+        <p class="section-sub">Have a platform to scale, toil to automate, or reliability to improve? Start by saying hi.</p>
+        <div class="hero-cta">
+          <a class="btn btn-glow" href="mailto:habijith2002@gmail.com">Say hi <span aria-hidden="true">↗</span></a>
+          <button class="btn btn-ghost" id="copy-email" type="button" data-email="habijith2002@gmail.com">Copy email</button>
+        </div>
+        <ul class="contact-list mono">
+          <li><span>location</span>Based in India</li>
+          <li><span>linkedin</span><a href="https://www.linkedin.com/in/abijith" target="_blank" rel="noopener">linkedin.com/in/abijith</a></li>
+          <li><span>email</span><a href="mailto:habijith2002@gmail.com">habijith2002@gmail.com</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <p>© <span id="year"></span> Abijith H · Engineered with uptime in mind.</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <!-- Project modal -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel glass-card">
+      <button class="modal-close" type="button" aria-label="Close project details">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
